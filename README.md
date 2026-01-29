@@ -3,10 +3,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anmolsri977" alt="anmolsri977" /></a> </p>
 
-- 🌱 I’m currently learning **Java Full Stack Development**
-
-- 💬 Ask me about **Problem Solving (DSA)**
-
+- 🌱 I’m currently learning **Java Full Stack Development** 
+- <3 **Machine Learning** and **Data Analysis**.
 - 📫 How to reach me **srivastavaanmol977@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
